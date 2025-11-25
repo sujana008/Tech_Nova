@@ -275,6 +275,11 @@
             height: 180px;
             object-fit: cover;
             display: block;
+            transition: var(--transition);
+        }
+
+        .member-card:hover .member-img {
+            transform: scale(1.05);
         }
 
         .member-placeholder {
@@ -310,6 +315,7 @@
         .member-links {
             display: flex;
             gap: 10px;
+            flex-wrap: wrap;
         }
 
         .member-link {
@@ -676,9 +682,10 @@
                 <p>Meet the talented individuals behind Team TechNova:</p>
                 
                 <div class="members-container">
-                    <!-- First member with profile link -->
+                    <!-- Sujana Shahrin with profile picture -->
                     <div class="member-card">
-                        <div class="member-placeholder">
+                        <img src="sujana.jpg" alt="Sujana Shahrin" class="member-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="member-placeholder" style="display: none;">
                             <span>SS</span>
                         </div>
                         <div class="member-info">
@@ -693,9 +700,10 @@
                         </div>
                     </div>
 
-                    <!-- Other members without profile links -->
+                    <!-- Mymuna Rahman with profile picture -->
                     <div class="member-card">
-                        <div class="member-placeholder">
+                        <img src="mymuna.jpg" alt="Mymuna Rahman" class="member-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="member-placeholder" style="display: none;">
                             <span>MR</span>
                         </div>
                         <div class="member-info">
@@ -704,8 +712,10 @@
                         </div>
                     </div>
 
+                    <!-- Sumaiya Nasrin Sadiya with profile picture -->
                     <div class="member-card">
-                        <div class="member-placeholder">
+                        <img src="sadiya.jpeg" alt="Sumaiya Nasrin Sadiya" class="member-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="member-placeholder" style="display: none;">
                             <span>SS</span>
                         </div>
                         <div class="member-info">
@@ -714,8 +724,10 @@
                         </div>
                     </div>
 
+                    <!-- Farjana Tabassum Nishat with profile picture -->
                     <div class="member-card">
-                        <div class="member-placeholder">
+                        <img src="farjana.jpg" alt="MST. Farjana Tabassum Nishat" class="member-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="member-placeholder" style="display: none;">
                             <span>FN</span>
                         </div>
                         <div class="member-info">
@@ -724,8 +736,10 @@
                         </div>
                     </div>
 
+                    <!-- MD Ashraful Islam with profile picture -->
                     <div class="member-card">
-                        <div class="member-placeholder">
+                        <img src="download.jpg" alt="MD Ashraful Islam" class="member-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="member-placeholder" style="display: none;">
                             <span>AI</span>
                         </div>
                         <div class="member-info">
